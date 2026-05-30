@@ -1,0 +1,59 @@
+﻿Analyzing signup.dart...                                        
+
+warning - Unused import: 'login.dart' - lib\firebase\signup.dart:3:8 - unused_import
+   info - Constructors for public widgets should have a named 'key' parameter - lib\firebase\signup.dart:5:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - lib\firebase\signup.dart:7:3 - library_private_types_in_public_api
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:22:21 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:23:18 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:24:20 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:30:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:36:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:42:21 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:43:30 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:45:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:46:36 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:52:21 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:55:37 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:60:37 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:65:39 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:71:39 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:76:30 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:86:21 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:90:37 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:95:39 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:101:39 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:105:37 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:124:30 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:125:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:127:36 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:134:21 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:138:37 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:143:39 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:149:39 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:153:37 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:172:30 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:173:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:175:36 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:182:21 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:185:42 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:190:34 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:195:30 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:197:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:212:42 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:215:46 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:230:31 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:231:42 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:238:21 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:244:34 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:245:36 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:251:38 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\firebase\signup.dart:254:40 - prefer_const_constructors
+
+flutter : 48 issues found. (ran in 2.5s)
+At line:1 char:1
++ flutter analyze lib/firebase/signup.dart > signup_analyze.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (48 issues found. (ran in 2.5s):St 
+   ring) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

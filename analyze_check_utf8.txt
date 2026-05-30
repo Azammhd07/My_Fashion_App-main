@@ -1,0 +1,271 @@
+﻿Analyzing 4 items...                                            
+
+   info - Constructors for public widgets should have a named 'key' parameter - lib\main.dart:24:7 - use_key_in_widget_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:35:25 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:36:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:37:30 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:39:29 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:48:29 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:52:37 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:53:33 - prefer_const_constructors
+   info - Invalid use of a private type in a public API - lib\main.dart:67:3 - library_private_types_in_public_api
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:81:52 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:84:30 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:87:49 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:104:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:106:21 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:107:18 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:108:20 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:118:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:119:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:120:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:123:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:132:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:135:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:138:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:145:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:157:29 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:160:25 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:161:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:162:34 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:164:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:166:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:174:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:184:27 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:189:25 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:190:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:191:34 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:193:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:195:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:203:15 - prefer_const_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - lib\screens\about.dart:3:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - lib\screens\about.dart:5:3 - library_private_types_in_public_api
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:13:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:15:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:17:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:19:17 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:21:20 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:31:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:36:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:37:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:39:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:42:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:45:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:46:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:48:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:50:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:53:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:56:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:57:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:64:29 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:71:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:73:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:79:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:90:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:93:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:94:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:101:29 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:108:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:110:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:116:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:120:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:130:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:134:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\about.dart:147:13 - prefer_const_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - lib\screens\product_list_screen.dart:10:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - lib\screens\product_list_screen.dart:12:3 - library_private_types_in_public_api
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:46:29 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:66:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:68:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:74:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:84:18 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:86:20 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:92:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:96:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:116:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:120:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:121:29 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:122:29 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\screens\product_list_screen.dart:125:29 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:126:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:127:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:130:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:131:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:135:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:136:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:138:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:139:30 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:147:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:149:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:153:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:159:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:161:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:165:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:171:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:173:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:177:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:183:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:185:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:189:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:195:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:197:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:201:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:212:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:215:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:220:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:222:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:224:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:225:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:231:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:233:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:236:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:238:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:247:35 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:250:36 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:251:34 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:254:30 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:255:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:259:36 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:275:21 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:277:29 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:279:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:295:25 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:335:38 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:344:65 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:350:50 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:354:46 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:356:44 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:358:46 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:359:48 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:367:33 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\screens\product_list_screen.dart:368:45 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:369:37 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:372:46 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:374:37 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:375:37 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:378:46 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:380:37 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:381:37 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:384:46 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:397:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:399:29 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:400:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:401:33 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:402:30 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:403:31 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:414:27 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:416:36 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:419:38 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:425:38 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:434:63 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:436:38 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:438:40 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:439:42 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:458:27 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:462:27 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:466:27 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:470:27 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:478:31 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:495:38 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:496:40 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:498:42 - prefer_const_constructors
+   info - Use a 'SizedBox' to add whitespace to a layout - lib\screens\product_list_screen.dart:518:42 - sized_box_for_whitespace
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:536:41 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:539:50 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:546:41 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:549:50 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:550:52 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:567:34 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:568:36 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\screens\product_list_screen.dart:570:41 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:571:33 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:574:33 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:575:33 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:577:42 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:585:21 - prefer_const_constructors
+   info - Don't invoke 'print' in production code - lib\screens\product_list_screen.dart:588:25 - avoid_print
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:591:37 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:592:34 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:593:41 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:594:38 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:595:39 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:604:38 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:605:39 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:607:29 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:609:38 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\screens\product_list_screen.dart:612:43 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:613:35 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:615:44 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:618:46 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:626:39 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:643:46 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:644:48 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:646:50 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:653:43 - prefer_const_constructors
+   info - Use a 'SizedBox' to add whitespace to a layout - lib\screens\product_list_screen.dart:677:50 - sized_box_for_whitespace
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:696:49 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:699:58 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:700:60 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:708:49 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:709:49 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:720:42 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:721:44 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\screens\product_list_screen.dart:724:49 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:725:41 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:728:41 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:729:41 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:731:50 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:749:30 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:770:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:772:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:774:11 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:775:11 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\product_list_screen.dart:780:18 - prefer_const_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - lib\screens\profile.dart:4:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - lib\screens\profile.dart:6:3 - library_private_types_in_public_api
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:29:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:32:18 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:36:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:37:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:39:34 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:42:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:43:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:45:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:51:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:61:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:67:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:76:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:83:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:84:34 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:90:36 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:92:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:97:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:99:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:103:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:104:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:106:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:112:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:118:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:124:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:138:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:143:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:145:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:152:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:164:14 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:173:21 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:175:20 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:191:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:194:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:200:20 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:202:11 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:208:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\profile.dart:212:24 - prefer_const_constructors
+
+flutter : 260 issues found. (ran in 2.1s)
+At line:1 char:1
++ flutter analyze lib/main.dart lib/screens/product_list_screen.dart li ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (260 issues found. (ran in 2.1s):S 
+   tring) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
